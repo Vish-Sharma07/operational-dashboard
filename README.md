@@ -1,16 +1,21 @@
-# React + Vite
+# Operational Data Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based web application to visualize and manage operational task data interactively.
 
-Currently, two official plugins are available:
+## Features
+- Upload your own CSV file — dashboard auto-updates
+- Live search and status filters (All / Completed / In Progress / Pending)
+- Donut chart — task status breakdown
+- Bar chart — tasks by department
+- Sortable data table with progress bars
+- Color-coded priority and status badges
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+React, Tailwind CSS, Vite, JavaScript
 
-## React Compiler
+## Live Demo
+https://Vish-Sharma07.github.io/operational-dashboard/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+npm install
+npm run dev
