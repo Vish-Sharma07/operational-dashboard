@@ -19,3 +19,6 @@ https://Vish-Sharma07.github.io/operational-dashboard/
 ## Run Locally
 npm install
 npm run dev
+
+## Preview
+![Dashboard Preview](preview.png)
