@@ -1,8 +1,3 @@
-## 📸 Preview
-
-![Operational Dashboard Preview](./preview.PNG)
-
-
 # 📊 Operational Data Dashboard
 
 An interactive React-based dashboard for visualizing and managing operational task data.
