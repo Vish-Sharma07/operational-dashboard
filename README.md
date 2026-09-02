@@ -49,3 +49,51 @@ operational-dashboard/
 ├── tailwind.config.js
 ├── vite.config.js
 └── README.md
+```
+
+## ⚙️ Run Locally
+
+Clone the repository and install the required dependencies:
+
+```bash
+git clone https://github.com/Vish-Sharma07/operational-dashboard.git
+cd operational-dashboard
+npm install
+npm run dev
+```
+
+The application will then be available on your local development server.
+
+## 💡 What I Learned
+
+Building this project helped me strengthen my understanding of:
+
+- React component-based development
+- Handling and displaying CSV data
+- State management
+- Data filtering and searching
+- Data visualization
+- Building responsive user interfaces
+- Tailwind CSS
+- Deploying React applications using GitHub Pages
+
+## 🔮 Future Improvements
+
+- Add authentication
+- Add persistent database storage
+- Add data export functionality
+- Add date-based analytics
+- Add user-specific dashboards
+- Improve accessibility
+- Add more advanced data visualizations
+
+## 👩🏻‍💻 Author
+
+**Vishakha Sharma**
+
+- GitHub: [Vish-Sharma07](https://github.com/Vish-Sharma07)
+- LinkedIn: [Vishakha Sharma](https://www.linkedin.com/)
+
+---
+
+⭐ If you found this project interesting, feel free to explore the repository.
